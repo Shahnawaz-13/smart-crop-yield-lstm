@@ -1,0 +1,14 @@
+{
+  "model_version": "1.0.0",
+  "lstm_residual_std": 1.7332,
+  "best_config": {
+    "lstm_units_1": 64,
+    "lstm_units_2": 32,
+    "dense_units": 32,
+    "dropout_rate": 0.2,
+    "learning_rate": 0.003,
+    "batch_size": 32,
+    "epochs": 150,
+    "patience": 20
+  }
+}
