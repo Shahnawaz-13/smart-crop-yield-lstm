@@ -8,7 +8,10 @@ import plotly.graph_objects as go
 import requests
 import streamlit as st
 
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8000").rstrip("/")
+try:
+    API_URL = st.secrets.get("API_URL", os.getenv("API_URL", "http://127.0.0.1:8000")).rstrip("/")
+except Exception:
+    API_URL = os.getenv("API_URL", "http://127.0.0.1:8000").rstrip("/")
 NASA_POWER_URL = "https://power.larc.nasa.gov/api/temporal/monthly/point"
 BASE_DIR = Path(__file__).resolve().parent.parent
 REPORTS_DIR = BASE_DIR / "reports"
